@@ -1,0 +1,30 @@
+{
+  "model": "X-T2",
+  "slug": "x-t2",
+  "processor": "Unknown",
+  "file": "FWUP0010.DAT",
+  "version": "4.65",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+  "streams": [
+    {
+      "file": "stream_00_0x23025c.bin",
+      "offsetHex": "0x23025c",
+      "wordBits": 32,
+      "baseHex": "0xb51000",
+      "entryHex": "0xcf7c60",
+      "gzName": "stream_00_0x23025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x44025c.bin",
+      "offsetHex": "0x44025c",
+      "wordBits": 32,
+      "baseHex": "0x13d4000",
+      "entryHex": "0x13dad58",
+      "gzName": "stream_01_0x44025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
